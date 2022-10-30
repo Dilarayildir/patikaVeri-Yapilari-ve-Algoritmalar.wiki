@@ -33,38 +33,6 @@ Insertion Sort türüne göreyaptığımız sıralamada 18 sayısı başta ya da
 3,5,7|,8,2,9,4,14,6
 3,5,7,8|,2,9,4,14,6
 
-# Merge Sort Projesi
 
-# SORU: [16,21,11,8,12,22] Merge Sort
-
-# Yukarıdaki dizinin sort türüne göre aşamalarını yazınız.
-
- 	[16,21,11,8,12,22]                  		
-   [16,21,11]             [8,12,22]       	
-  [16]    [21,11]        [8]    [12,22]     	
- [16]   [21] [11]       [8]   [12] [22]    
-  [16]    [11,21]        [8]    [12,22]     	
-   [11,16,21]              [8,12,22]        	
-            [8,11,12,16,21,22]
-
-## Big-O gösterimini yazınız.
-
- O(n.logn)
-
-# Binary Search Tree Projesi
-
-## [7, 5, 1, 8, 3, 6, 0, 9, 4, 2] dizisinin Binary-Search-Tree aşamalarını yazınız.
-
-## Örnek: root x'dir. root'un sağından y bulunur. Solunda z bulunur vb.
-
-			7
-                       / \
-		      5   8
-                     / \   \9
-		    1   6
-	           / \
-                  0   3
-		       \
-                        4
 www.patika.dev
 
